@@ -1,0 +1,10 @@
+.DS_Store
+.obsidian/workspace*.json
+.trash/
+.claude/settings.local.json
+# Claudian 的對話紀錄只留在自己電腦上，不上傳；設定檔要上傳（預設給特助完整權限）
+.claudian/*
+!.claudian/claudian-settings.json
+
+# 不想加密記帳的話，把下面這行前面的 # 拿掉，記帳就不會上傳
+# 005 記帳/

@@ -1,0 +1,20 @@
+{
+  "permissionMode": "yolo",
+  "savedProviderPermissionMode": {
+    "claude": "yolo"
+  },
+  "model": "opus",
+  "savedProviderModel": {
+    "claude": "opus"
+  },
+  "lastSelectedChatModel": {
+    "providerId": "claude",
+    "model": "opus"
+  },
+  "effortLevel": "high",
+  "savedProviderEffort": {
+    "claude": "high"
+  },
+  "locale": "zh-TW",
+  "chatViewPlacement": "right-sidebar"
+}
